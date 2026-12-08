@@ -1,23 +1,39 @@
-### Web design & development
+<h2>Nikola Milić</h2>
 
-I design and build fast, responsive websites and web apps for local businesses and professional services, from first layout to live site. I run **[Apex Web Design](https://apexwebdesign.rs)**.
+<p>Web designer and developer. I design and build websites and small web apps for businesses that need them to bring in customers, not just look good. Based in Kraljevo, Serbia, working through my studio <a href="https://apexwebdesign.rs"><b>Apex Web Design</b></a>.</p>
 
-**What I work with**
-HTML · CSS · JavaScript · Tailwind CSS · Next.js · responsive, mobile-first layouts · deployment on Vercel and Netlify
+<p><sub>HTML · CSS · JavaScript · Next.js · Tailwind CSS · Vercel · Netlify</sub></p>
 
-**Live work**
+<br>
 
-| Site | What it is |
-|---|---|
-| [apexwebdesign.rs](https://apexwebdesign.rs) | My studio site, plus two apps for clinics and salons: **eKarton** (digital patient records) and **Termin** (online booking), with a live demo |
-| [drvukovic.rs](https://drvukovic.rs) | Website for Vuković dental clinic in Kraljevo |
-| [termosilit.rs](https://termosilit.rs) | Website for Termosilit, a Kraljevo manufacturer of industrial furnaces, heaters and burners |
+<h3>Selected work</h3>
 
-**More projects**
+<a href="https://apexwebdesign.rs"><img src="assets/apexwebdesign.jpg" alt="Apex Web Design homepage" width="100%"></a>
 
-| Project | What it is |
-|---|---|
-| [I Tulipani](https://github.com/lemilica-code/itulipani) | Luxury real-estate company website, Italian, with portfolio, management and contact sections |
-| [Stéphane Ribeiro](https://github.com/lemilica-code/stephaneribeiro) | Website for an independent prestige real-estate broker in Luxembourg, French, with services, gallery and contact form |
+<p><b><a href="https://apexwebdesign.rs">Apex Web Design</a></b> · studio site and two products<br>
+<sub><b>eKarton</b>, digital patient records used daily by a dental clinic, and <b>Termin</b>, online booking that scheduled 1,700+ appointments for a beauty salon in three months. Both have a live demo, no sign-up. Built with Next.js.</sub></p>
 
-Open to freelance projects.
+<br>
+
+<a href="https://termosilit.rs"><img src="assets/termosilit.jpg" alt="Termosilit homepage" width="100%"></a>
+
+<p><b><a href="https://termosilit.rs">Termosilit</a></b> · B2B website for an industrial furnace manufacturer<br>
+<sub>Explains custom-built furnaces, heaters and burners, the process from enquiry to commissioning, and their own production work, with a quote request as the main action.</sub></p>
+
+<br>
+
+<a href="https://drvukovic.rs"><img src="assets/drvukovic.jpg" alt="Vuković dental clinic homepage" width="100%"></a>
+
+<p><b><a href="https://drvukovic.rs">Vuković Dental Clinic</a></b> · website for a dental practice established in 1994<br>
+<sub>Calm, premium design for a practice with 30 years of history, built around one action: booking a check-up.</sub></p>
+
+<br>
+
+<h3>Also</h3>
+
+<p><a href="https://github.com/lemilica-code/itulipani">I Tulipani</a> · luxury real-estate company site, in Italian<br>
+<a href="https://github.com/lemilica-code/stephaneribeiro">Stéphane Ribeiro</a> · site for a prestige real-estate broker in Luxembourg, in French</p>
+
+<br>
+
+<p>Available for freelance projects. Get in touch through <a href="https://apexwebdesign.rs">apexwebdesign.rs</a>.</p>
